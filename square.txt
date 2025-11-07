@@ -1,0 +1,2 @@
+base F
+rule F qF+F+F+Fa
